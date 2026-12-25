@@ -1,1 +1,4 @@
 # Baseline overlay; image tags (not digests) written here by app-baseline CI. TODO
+images:
+  - newName: ghcr.io/eb2033/gitsentry-baseline-application-backend
+    newTag: 1e6ce298be5d4621fb422ab7a0aecb8c26588fcc
